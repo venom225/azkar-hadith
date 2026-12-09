@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.AzkarHadith" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">#1976D2</item>
+        <item name="android:colorPrimaryDark">#1565C0</item>
+        <item name="android:colorAccent">#FF4081</item>
+    </style>
+</resources>
